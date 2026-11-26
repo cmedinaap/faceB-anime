@@ -40,3 +40,29 @@ button.addEventListener("click", () => {
 
 
 })
+
+//Allumer la scene 
+
+// 1 creer une variable "scene" qui selectionne dans lz DOM
+// l'element qui a l'id "#scene"
+let scene = document.querrySelector("#scene")
+
+console.log(scene)
+
+//2 l'element créer une variable #interrupteur qui selectionne dans le DOM
+//l'element qui a l'id  "#interrupteur"
+let interrupteur = document.querySelector("#interrupteur")
+console.log(interrupteur)
+// 3 créer une variable "text" qui slectionne 
+//l'element qui a l'id "#libelle-scene"
+let text = document.querySelector("#libelle-scene")
+console.log(texte)
+
+// 4 creer un ecouteur de type "click" sur l'element "interrupteur"
+interrupteur.addEventListener("click", () => {
+    console.log("j'ai été claqué")
+
+    scene.classList.add("allumee")
+})
+//5 ajouter la classe "allume" a l'élèment "interrupteur"
+
